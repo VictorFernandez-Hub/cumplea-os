@@ -1,0 +1,18 @@
+CÓMO SUBIR LA PÁGINA DE DEYSI A RENDER
+
+1. Entra a https://github.com/new y crea un repositorio. Elige "Private",
+   porque la página lleva fotos personales.
+2. En el repositorio, toca "uploading an existing file", sube index.html
+   y render.yaml, y guarda con "Commit changes".
+3. Entra a https://dashboard.render.com con tu cuenta de GitHub.
+4. Toca New > Blueprint, conecta ese repositorio y confirma.
+   Render lee render.yaml y configura todo solo.
+5. Al terminar te da un enlace que acaba en .onrender.com. Ese es el que
+   le mandas a Deysi.
+
+Si prefieres New > Static Site: deja vacío el comando de compilación
+(Build Command) y pon un punto (.) en la carpeta a publicar (Publish Directory).
+
+Ten en cuenta: aunque el repositorio sea privado, cualquiera que tenga el
+enlace de Render podrá ver la página y las fotos. La página pide a los buscadores
+como Google que no la muestren.

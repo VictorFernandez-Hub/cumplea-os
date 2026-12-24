@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: feliz-cumple-deysi
+    runtime: static
+    buildCommand: echo "Sin compilación"
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: X-Robots-Tag
+        value: noindex
